@@ -10,4 +10,3 @@ Desenvolvedor Front End em formação, criando projetos com:
 Possuo sólida experiência em áreas financeira e administrativa, o que me permite unir visão de negócio, análise e desenvolvimento de interfaces funcionais e bem estruturadas.
 Estou em constante aprendizado e evolução na área de tecnologia.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nerycruz2018-maker)](https://github.com/anuraghazra/github-readme-stats)
